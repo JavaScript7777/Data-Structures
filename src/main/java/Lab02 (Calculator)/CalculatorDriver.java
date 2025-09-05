@@ -6,7 +6,7 @@ import javax.swing.JFrame;
  * % (modulus) function buttons
  * 
  * @author  JavaScript7777
- * @version v0.03 - partially tested
+ * @version v0.05 - untested
  * @see     Constants
  * @see     Calculator
  * @since   v0.01 - untested

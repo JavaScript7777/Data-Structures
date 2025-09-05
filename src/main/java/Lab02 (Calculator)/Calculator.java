@@ -6,6 +6,8 @@ import javax.swing.JButton;
 import java.awt.BorderLayout;
 import java.awt.FlowLayout;
 
+import java.awt.event.ActionEvent;
+
 /**
  * The main JPanel, holding all parts of the calcultor itself
  * <p>
@@ -17,7 +19,7 @@ import java.awt.FlowLayout;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v0.03 - partially tested
+ * @version v0.05 - untested
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -74,9 +76,9 @@ public class Calculator extends JPanel {
         northPanel = getInitialNorthPanel();
         add(northPanel, BorderLayout.NORTH);
 
-        //     // Creates the center (bottom) panel with the functions
-        // centerPanel = getInitialNorthPanel();
-        // add(centerPanel, BorderLayout.CENTER);
+            // Creates the center (bottom) panel with the functions
+        centerPanel = getInitialCenterPanel();
+        add(centerPanel, BorderLayout.CENTER);
 
     }
 
@@ -84,6 +86,7 @@ public class Calculator extends JPanel {
      * Returns the north panel with input and output labels and text fields
      * 
      * @return the original north panel
+     * @since  v0.02 - untested
      */
     private JPanel getInitialNorthPanel() {
 
@@ -119,6 +122,154 @@ public class Calculator extends JPanel {
 
             // return the generated panel
         return panel;
+    }
+
+    /**
+     * Returns the center panel with function buttons
+     * 
+     * @return the original center panel
+     */
+    private JPanel getInitialCenterPanel() {
+
+            // initialize panel
+        JPanel panel = new JPanel();
+        panel.setLayout(new FlowLayout());
+
+            // Addition function button
+        JButton additionButton = new JButton("+");
+        additionButton.addActionListener(Calculator::addNumbers);
+        panel.add(additionButton);
+
+            // Subtraction function button
+        JButton subtractionButton = new JButton("-");
+        subtrationButton.addActionListener(Calculator::subtractNumbers);
+        panel.add(subtractionButton);
+
+            // Multiplication function button
+        JButton multiplicationButton = new JButton("x");
+        multiplicationButton.addActionListener(Calculator::multiplyNumbers);
+        panel.add(subtractButton);
+
+            // Division function button
+        JButton divisionButton = new JButton("/");
+        subtrationButton.addActionListener(Calculator::divideNumbers);
+        panel.add(subtractButton);
+
+            // Modulus function button
+        JButton modulusButton = new JButton("%");
+        modulusButton.addActionListener(Calculator::subtractNumbers);
+        panel.add(modulusButton);
+
+            // Rester funcion buttton
+        JButton resetButton = new JButton("reset");
+        resetButton.addActionListener(Calculator::);
+
+    }
+
+    /**
+     * Adds the numbers in input1 and input2 and changes the output to the
+     * answer of the question, if there are letters or symbols, it won't make
+     * updates.
+     * 
+     * @param e the action that occured
+     */
+    private void addNumbers(ActionEvent e) {
+        try {
+            double input1 = Double.parseDouble(this.input1.getText());
+            double input2 = Double.parseDouble(this.input2.getText());
+            double answer = input1 + input2;
+            output.setText(new String(answer));
+        } catch (Exception e) {
+            // Do nothing if invalid input
+        }
+    }
+
+    /**
+     * Subtracts the number from input2 from input1 and changes the output to
+     * the answer of the question, if there are letters or symbols, it won't
+     * make updates.
+     * 
+     * @param e the action that occured
+     */
+    private void subtractNumbers(ActionEvent e) {
+        try {
+            double input1 = Double.parseDouble(this.input1.getText());
+            double input2 = Double.parseDouble(this.input2.getText());
+            double answer = input1 - input2;
+            output.setText(new String(answer));
+        } catch (Exception e) {
+            // Do nothing if invalid input
+        }
+    }
+
+    /**
+     * Multiplies the numbers in input1 and input2 and changes the output to
+     * the answer of the question, if there are letters or symbols, it won't
+     * make updates.
+     * 
+     * @param e the action that occured
+     */
+    private void multiplyNumbers(ActionEvent e) {
+
+        try {
+            double input1 = Double.parseDouble(this.input1.getText());
+            double input2 = Double.parseDouble(this.input2.getText());
+            double answer = input1 * input2;
+            output.setText(new String(answer));
+        } catch (Exception e) {
+            // Do nothing if invalid input
+        }
+
+    }
+
+    /**
+     * Divides the number from input2 from input1 and changes the output to
+     * the answer of the question, if there are letters or symbols, it won't
+     * make updates.
+     * 
+     * @param e the action that occured
+     */
+    private void divideNumbers(ActionEvent e) {
+        try {
+            double input1 = Double.parseDouble(this.input1.getText());
+            double input2 = Double.parseDouble(this.input2.getText());
+            double answer = input1 / input2;
+            output.setText(new String(answer));
+        } catch (Exception e) {
+            // Do nothing if invalid input
+        }
+    }
+
+    /**
+     * Makes output the answer to the modulus of input1 and input2
+     * 
+     * @param e the action that occured
+     */
+    private void moduloNumbers(ActionEvent e) {
+
+        try {
+            double input1 = Double.parseDouble(this.input1.getText());
+            double input2 = Double.parseDouble(this.input2.getText());
+            double answer = input1 % input2;
+            output.setText(new String(answer));
+        } catch (Exception e) {
+            // Do nothing if invalid input
+        }
+
+    }
+
+    /**
+     * Resets the text fields to orginal values
+     * 
+     * @param e the action that occured
+     */
+    private void resetNumbers(ActionEvent e) {
+        
+            // Change text field text to default text
+        input1.setText("1234");
+        input2.setText("5678");
+        output.setText("0000");
+
     }
 
 }
