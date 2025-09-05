@@ -1,0 +1,33 @@
+import javax.swing.JFrame;
+
+/**
+ * Creates a frame with a 5 function calculator, displaying
+ * 2 input textboxes, 1 output textbox, and +, -, x, /, and
+ * % (modulus) function buttons
+ * 
+ * @author  JavaScript7777
+ * @version v0.02 - untested
+ * @see     Calculator
+ * @since   v0.01 - untested
+ */
+public class CalculatorDriver {
+
+    /**
+     * main method, launches the window
+     * 
+     * @param args required; does not effect the output
+     * @since      v0.01 - untested
+     */
+    public static void main(String[] args) {
+        
+            // Create and display the window
+        JFrame frame = new Frame(Constants.FRAME_TITLE);
+        frame.getContentPane().setPreferredSize(Constants.FRAME_SIZE);
+        frame.pack();
+        frame.setLocation(Constants.FRAME_LOCATION);
+        frame.add(new Calculator());
+        frame.setVisible(Constants.FRAME_VISIBILITY);
+
+    }
+
+}

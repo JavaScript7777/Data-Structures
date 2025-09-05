@@ -6,6 +6,7 @@ center, with section name and specific colors
 
 ## Future Imporvements
 - Allow resizeabilitly (keep square, maybe resize text)
+- Change frame title to "Lab01 (Graghics Intro)"
 
 ## Change Log
 Changes made between updates, update names with:
@@ -38,12 +39,12 @@ but might not be all of the fixes.
 
 ### [v0.02 - untested] -- 8-27-2025
 - Color Constants Update
-- Added:      More constants to Constants.java
-- Added:      Comment for code snippet to Driver01.java
-- Updated:    Panel01.java with new constants
-- Issue:      Constants for label names not linked
-- Bug:        Labels not centered
-- Bug Fix:    Improved to east label color, now dark green
+- Added:   More constants to Constants.java
+- Added:   Comment for code snippet to Driver01.java
+- Updated: Panel01.java with new constants
+- Issue:   Constants for label names not linked
+- Bug:     Labels not centered
+- Bug Fix: Improved to east label color, now dark green
 
 ### [v0.01 - untested] -- 8-27-2025
 - Initial program

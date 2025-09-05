@@ -1,0 +1,26 @@
+# Lab01
+This lab introduces buttons, action listeners and,
+text boxes into GUI development, in a calculator lab.
+It is a simple 5 function calculator with +, -, x, /,
+and % (modulus). There a 3 text boxes, the first 2 are
+editable to input the left and right numbers to the
+operations, the last gives the answer after clicking
+an operation.
+
+## Change Log
+Changes made between updates, update names with:
+- "- untested", are changes made over online editors,
+was unable to be tested.
+- "- partially tested" are changes added after testing
+but might not be all of the fixes.
+
+### [v0.02 - untested] -- 9-4-2025
+- First Test Prep
+- Added:   Constants.java
+- Updated: CalculatorDriver.java, added a JFrame
+- Updated: CalculatoeDriver.java, added north panel with input and out put text fields and labels
+
+### [v0.01 - untested] -- 9-4-2025
+- Intitial File Creation
+- Added: Calculator.java
+- Added: CalculatorDriver.java
