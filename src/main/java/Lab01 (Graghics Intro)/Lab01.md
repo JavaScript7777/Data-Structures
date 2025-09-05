@@ -15,6 +15,10 @@ was unable to be tested.
 - "- partially tested" are changes adde after testing
 but might not be all of the fixes.
 
+### [v1.02 - untested] -- 9-4-2025
+Improvments 1
+- Improvement: Set default close operation to exit on close
+
 ### [v1.01] -- 8-28-2025
 - Fixed errors
 

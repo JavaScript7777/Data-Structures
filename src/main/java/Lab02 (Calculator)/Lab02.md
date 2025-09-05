@@ -14,6 +14,11 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v0.04 - partially tested] -- 9-4-2025
+- Test 2 Revisions
+- Fix:         Reversed components
+- Improvement: Set the default close operation to exit on close
+
 ### [v0.03 - partially tested] -- 9-4-2025
 - Test 1 Revisions
 - Fix: Frame constructor used for JFrame

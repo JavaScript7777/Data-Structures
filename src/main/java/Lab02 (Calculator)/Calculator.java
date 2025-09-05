@@ -93,29 +93,29 @@ public class Calculator extends JPanel {
 
             // Label for input1
         JLabel input1Label = new JLabel("Input 1:");
-        panel.add(input1Label, FlowLayout.LEFT);
+        panel.add(input1Label);
 
             // Input first number
         input1 = new JTextField("1234");
         input1.setEditable(true);
-        panel.add(input1, FlowLayout.LEFT);
+        panel.add(input1);
 
             // Label for input1
         JLabel input2Label = new JLabel("Input 2:");
-        panel.add(input2Label, FlowLayout.LEFT);
+        panel.add(input2Label);
 
             // Input first number
         input2 = new JTextField("5678");
         input2.setEditable(true);
-        panel.add(input2, FlowLayout.LEFT);
+        panel.add(input2);
 
             // Label for input1
         JLabel outputLabel = new JLabel("Answer:");
-        panel.add(outputLabel, FlowLayout.LEFT);
+        panel.add(outputLabel);
 
             // Output for answer
         output = new JTextField("0000");
-        panel.add(output, FlowLayout.LEFT);
+        panel.add(output);
 
             // return the generated panel
         return panel;

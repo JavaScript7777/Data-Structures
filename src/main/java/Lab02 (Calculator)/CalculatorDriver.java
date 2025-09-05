@@ -27,6 +27,7 @@ public class CalculatorDriver {
         frame.pack();
         frame.setLocation(Constants.FRAME_LOCATION);
         frame.add(new Calculator());
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setVisible(Constants.FRAME_VISIBILITY);
 
     }

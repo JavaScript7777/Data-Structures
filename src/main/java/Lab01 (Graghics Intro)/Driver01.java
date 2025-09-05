@@ -26,6 +26,7 @@ public class Driver01 {
         frame.pack();
         frame.setLocation(Constants.FRAME_LOCATION);
         frame.add(new Panel01());
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setVisible(Constants.FRAME_VISIBILITY);
 
     }
