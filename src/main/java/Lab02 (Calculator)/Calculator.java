@@ -17,7 +17,8 @@ import java.awt.FlowLayout;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v0.02 - untested
+ * @version v0.03 - partially tested
+ * @see     Constants
  * @since   v0.01 - untested
  */
 public class Calculator extends JPanel {
@@ -38,16 +39,22 @@ public class Calculator extends JPanel {
 
     /**
      * The text field for the first input
+     * 
+     * @since v0.02 - untested
      */
     private JTextField input1;
 
     /**
      * The text field for the second input
+     * 
+     * @since v0.02 - untested
      */
     private JTextField input2;
 
     /**
      * The text field for the answer
+     * 
+     * @since v0.02 - untested
      */
     private JTextField output;
 
@@ -98,19 +105,20 @@ public class Calculator extends JPanel {
         panel.add(input2Label, FlowLayout.LEFT);
 
             // Input first number
-        input1 = new JTextField("5678");
-        input1.setEditable(true);
-        panel.add(input1, FlowLayout.LEFT);
+        input2 = new JTextField("5678");
+        input2.setEditable(true);
+        panel.add(input2, FlowLayout.LEFT);
 
             // Label for input1
         JLabel outputLabel = new JLabel("Answer:");
         panel.add(outputLabel, FlowLayout.LEFT);
 
             // Output for answer
-        input1 = new JTextField("0000");
-        input1.setEditable(true);
-        panel.add(input1, FlowLayout.LEFT);
+        output = new JTextField("0000");
+        panel.add(output, FlowLayout.LEFT);
 
+            // return the generated panel
+        return panel;
     }
 
 }

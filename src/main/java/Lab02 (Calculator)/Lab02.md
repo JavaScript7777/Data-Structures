@@ -14,6 +14,11 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v0.03 - partially tested] -- 9-4-2025
+- Test 1 Revisions
+- Fix: Frame constructor used for JFrame
+- Fix: Used wrong variable names for text fields
+
 ### [v0.02 - untested] -- 9-4-2025
 - First Test Prep
 - Added:   Constants.java
