@@ -14,8 +14,13 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v0.07 - partially tested] -- 9-5-2025
+- Final Test Prep 3
+- Fixed: new String(double) assumption
+- Fixed: Duplicate variable names in action methods
+
 ### [v0.06 - partially tested] -- 9-5-2025
-- Finale Test Prep 2
+- Final Test Prep 2
 - Fixed: Spelling errors
 - Fixed: Double colon operators
 
