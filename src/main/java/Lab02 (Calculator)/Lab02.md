@@ -14,6 +14,11 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v0.08 - partially tested] -- 9-5-2025
+- Final Test Prep 3
+- Fixed: missing resetButton
+- Fixed: String.stringOf(double) -> String.valueOf (double)
+
 ### [v0.07 - partially tested] -- 9-5-2025
 - Final Test Prep 3
 - Fixed: new String(double) assumption
@@ -42,7 +47,7 @@ but might not be all of the fixes.
 - First Test Prep
 - Added:   Constants.java
 - Updated: CalculatorDriver.java, added a JFrame
-- Updated: CalculatoeDriver.java, added north panel with input and out put text fields and labels
+- Updated: CalculatoeDriver.java, added north panel with input and output text fields and labels
 
 ### [v0.01 - untested] -- 9-4-2025
 - Intitial File Creation

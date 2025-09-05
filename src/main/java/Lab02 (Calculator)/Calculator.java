@@ -19,7 +19,7 @@ import java.awt.event.ActionEvent;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v0.06 - partially tested
+ * @version v0.08 - partially tested
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -118,6 +118,7 @@ public class Calculator extends JPanel {
 
             // Output for answer
         output = new JTextField("0000");
+        output.setEditable(false);
         panel.add(output);
 
             // return the generated panel
@@ -163,7 +164,8 @@ public class Calculator extends JPanel {
 
             // Reset function buttton
         JButton resetButton = new JButton("reset");
-        resetButton.addActionListener(this::resetButton);
+        resetButton.addActionListener(this::resetNumbers);
+        panel.add(resetButton)
 
             // Return the generated panel
         return panel;
@@ -185,7 +187,7 @@ public class Calculator extends JPanel {
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 + input2;
-            output.setText(String.stringOf(answer));
+            output.setText(String.valueOf(answer));
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -207,7 +209,7 @@ public class Calculator extends JPanel {
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 - input2;
-            output.setText(String.stringOf(answer));
+            output.setText(String.valueOf(answer));
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -230,7 +232,7 @@ public class Calculator extends JPanel {
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 * input2;
-            output.setText(String.stringOf(answer));
+            output.setText(String.valueOf(answer));
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -253,7 +255,7 @@ public class Calculator extends JPanel {
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 / input2;
-            output.setText(String.stringOf(answer));
+            output.setText(String.valueOf(answer));
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -274,7 +276,7 @@ public class Calculator extends JPanel {
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 % input2;
-            output.setText(String.stringOf(answer));
+            output.setText(String.valueOf(answer));
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
