@@ -14,10 +14,14 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
-### [v0.05 - untested] -- 9-4-2025
+### [v0.06 - partially tested] -- 9-5-2025
+- Finale Test Prep 2
+- Fixed: Spelling errors
+- Fixed: Double colon operators
+
+### [v0.05 - untested] -- 9-5-2025
 - Final Test Prep
 - Added: center panel with all function buttons
-
 
 ### [v0.04 - partially tested] -- 9-4-2025
 - Test 2 Revisions

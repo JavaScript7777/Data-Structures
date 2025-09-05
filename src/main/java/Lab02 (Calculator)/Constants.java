@@ -7,7 +7,7 @@ import java.awt.Point;
  * or CalculatorDriver
  * 
  * @author  JavaScript7777
- * @version v0.05 - untested
+ * @version v0.06 - partially tested
  * @see     Calculator
  * @see     CalculatorDriver
  * @since   v0.02 - untested

@@ -19,7 +19,7 @@ import java.awt.event.ActionEvent;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v0.05 - untested
+ * @version v0.06 - partially tested
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -128,6 +128,7 @@ public class Calculator extends JPanel {
      * Returns the center panel with function buttons
      * 
      * @return the original center panel
+     * @since   v0.05 - untested
      */
     private JPanel getInitialCenterPanel() {
 
@@ -137,32 +138,32 @@ public class Calculator extends JPanel {
 
             // Addition function button
         JButton additionButton = new JButton("+");
-        additionButton.addActionListener(Calculator::addNumbers);
+        additionButton.addActionListener(this::addNumbers);
         panel.add(additionButton);
 
             // Subtraction function button
         JButton subtractionButton = new JButton("-");
-        subtrationButton.addActionListener(Calculator::subtractNumbers);
+        subtractionButton.addActionListener(this::subtractNumbers);
         panel.add(subtractionButton);
 
             // Multiplication function button
         JButton multiplicationButton = new JButton("x");
-        multiplicationButton.addActionListener(Calculator::multiplyNumbers);
+        multiplicationButton.addActionListener(this::multiplyNumbers);
         panel.add(subtractButton);
 
             // Division function button
         JButton divisionButton = new JButton("/");
-        subtrationButton.addActionListener(Calculator::divideNumbers);
+        divisionButton.addActionListener(this::divideNumbers);
         panel.add(subtractButton);
 
             // Modulus function button
         JButton modulusButton = new JButton("%");
-        modulusButton.addActionListener(Calculator::subtractNumbers);
+        modulusButton.addActionListener(this::moduloNumbers);
         panel.add(modulusButton);
 
             // Rester funcion buttton
         JButton resetButton = new JButton("reset");
-        resetButton.addActionListener(Calculator::);
+        resetButton.addActionListener(this::resetButton);
 
     }
 
@@ -172,9 +173,13 @@ public class Calculator extends JPanel {
      * updates.
      * 
      * @param e the action that occured
+     * @since   v0.05 - untested
      */
     private void addNumbers(ActionEvent e) {
+
+            // Catch exceptions thrown if there are letters
         try {
+                // Add the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 + input2;
@@ -190,9 +195,13 @@ public class Calculator extends JPanel {
      * make updates.
      * 
      * @param e the action that occured
+     * @since   v0.05 - untested
      */
     private void subtractNumbers(ActionEvent e) {
+
+            // Catch exceptions thrown if there are letters
         try {
+                // Subtract the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 - input2;
@@ -200,6 +209,7 @@ public class Calculator extends JPanel {
         } catch (Exception e) {
             // Do nothing if invalid input
         }
+
     }
 
     /**
@@ -208,10 +218,13 @@ public class Calculator extends JPanel {
      * make updates.
      * 
      * @param e the action that occured
+     * @since   v0.05 - untested
      */
     private void multiplyNumbers(ActionEvent e) {
 
+            // Catch excpetions thrown if there are letters
         try {
+                // Multiply the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 * input2;
@@ -228,9 +241,13 @@ public class Calculator extends JPanel {
      * make updates.
      * 
      * @param e the action that occured
+     * @since   v0.05 - untested
      */
     private void divideNumbers(ActionEvent e) {
+
+            // Catch excetions thrown if there are letters
         try {
+                // Divide the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 / input2;
@@ -238,16 +255,20 @@ public class Calculator extends JPanel {
         } catch (Exception e) {
             // Do nothing if invalid input
         }
+
     }
 
     /**
      * Makes output the answer to the modulus of input1 and input2
      * 
      * @param e the action that occured
+     * @since   v0.05 - untested
      */
     private void moduloNumbers(ActionEvent e) {
 
+            // Catch exceptions thrown if there are letters
         try {
+                // Modulo numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 % input2;
@@ -262,6 +283,7 @@ public class Calculator extends JPanel {
      * Resets the text fields to orginal values
      * 
      * @param e the action that occured
+     * @since   v0.05 - untested
      */
     private void resetNumbers(ActionEvent e) {
         
