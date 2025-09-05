@@ -19,7 +19,7 @@ import java.awt.event.ActionEvent;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v0.08 - partially tested
+ * @version v1.00 - untested
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -95,30 +95,30 @@ public class Calculator extends JPanel {
         panel.setLayout(new FlowLayout());
 
             // Label for input1
-        JLabel input1Label = new JLabel("Input 1:");
+        JLabel input1Label = new JLabel(Constants.INPUT1_LABEL_TEXT);
         panel.add(input1Label);
 
             // Input first number
-        input1 = new JTextField("1234");
-        input1.setEditable(true);
+        input1 = new JTextField(Constants.INITIAL_INPUT1_FIELD_TEXT);
+        input1.setEditable(Constants.EDITABLE_INPUT);
         panel.add(input1);
 
             // Label for input1
-        JLabel input2Label = new JLabel("Input 2:");
+        JLabel input2Label = new JLabel(Constants.INPUT2_LABEL_TEXT);
         panel.add(input2Label);
 
             // Input first number
-        input2 = new JTextField("5678");
-        input2.setEditable(true);
+        input2 = new JTextField(Constants.INITIAL_INPUT2_FIELD_TEXT);
+        input2.setEditable(Constants.EDITABLE_INPUT);
         panel.add(input2);
 
             // Label for input1
-        JLabel outputLabel = new JLabel("Answer:");
+        JLabel outputLabel = new JLabel(Constants.OUTPUT_LABEL_TEXT);
         panel.add(outputLabel);
 
             // Output for answer
-        output = new JTextField("0000");
-        output.setEditable(false);
+        output = new JTextField(Constants.INITIAL_OUTPUT_FIELD_TEXT);
+        output.setEditable(Constants.EDITABLE_OUTPUT);
         panel.add(output);
 
             // return the generated panel
@@ -138,34 +138,34 @@ public class Calculator extends JPanel {
         panel.setLayout(new FlowLayout());
 
             // Addition function button
-        JButton additionButton = new JButton("+");
+        JButton additionButton = new JButton(Constants.ADDITION_BUTTON_LABEL);
         additionButton.addActionListener(this::addNumbers);
         panel.add(additionButton);
 
             // Subtraction function button
-        JButton subtractionButton = new JButton("-");
+        JButton subtractionButton = new JButton(Constants.SUBTRACTION_BUTTON_LABEL);
         subtractionButton.addActionListener(this::subtractNumbers);
         panel.add(subtractionButton);
 
             // Multiplication function button
-        JButton multiplicationButton = new JButton("x");
+        JButton multiplicationButton = new JButton(Constants.MULTIPLICATION_BUTTON_LABEL);
         multiplicationButton.addActionListener(this::multiplyNumbers);
         panel.add(multiplicationButton);
 
             // Division function button
-        JButton divisionButton = new JButton("/");
+        JButton divisionButton = new JButton(Constants.DIVISION_BUTTON_LABEL);
         divisionButton.addActionListener(this::divideNumbers);
         panel.add(divisionButton);
 
             // Modulus function button
-        JButton modulusButton = new JButton("%");
+        JButton modulusButton = new JButton(Constants.MODULUS_BUTTON_LABEL);
         modulusButton.addActionListener(this::moduloNumbers);
         panel.add(modulusButton);
 
             // Reset function buttton
-        JButton resetButton = new JButton("reset");
+        JButton resetButton = new JButton(Constant.RESET_BUTTON_LABEL);
         resetButton.addActionListener(this::resetNumbers);
-        panel.add(resetButton)
+        panel.add(resetButton);
 
             // Return the generated panel
         return panel;
@@ -292,9 +292,9 @@ public class Calculator extends JPanel {
     private void resetNumbers(ActionEvent e) {
         
             // Change text field text to default text
-        input1.setText("1234");
-        input2.setText("5678");
-        output.setText("0000");
+        input1.setText(Constants.INITIAL_INPUT1_FIELD_TEXT);
+        input2.setText(Constants.INITIAL_INPUT2_FIELD_TEXT);
+        output.setText(Constants.INITIAL_OUTPUT_FIELD_TEXT);
 
     }
 

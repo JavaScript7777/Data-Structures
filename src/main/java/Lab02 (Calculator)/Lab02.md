@@ -14,6 +14,11 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v1.0 - untested] -- 9-5-2025
+- Constants Update
+- Added:   A bunch of constants in Constant.java
+- Updated: Calculator.java with new constants
+
 ### [v0.08 - partially tested] -- 9-5-2025
 - Final Test Prep 3
 - Fixed: missing resetButton
