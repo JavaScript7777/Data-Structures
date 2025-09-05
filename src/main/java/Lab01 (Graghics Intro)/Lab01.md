@@ -4,10 +4,15 @@ was to create a JFrame, with a JPanel that has a
 BorderLayout. Label the north, west, east, south, and
 center, with section name and specific colors
 
+## Future Imporvements
+- Allow resizeabilitly (keep square, maybe resize text)
+
 ## Change Log
-Changes made between updates, update names with
-"- untested", are changes made over online editors,
-was unable to be tested
+Changes made between updates, update names with:
+- "- untested", are changes made over online editors,
+was unable to be tested.
+- "- partially tested" are changes adde after testing
+but might not be all of the fixes.
 
 ### [v1.01] -- 8-28-2025
 - Fixed errors
