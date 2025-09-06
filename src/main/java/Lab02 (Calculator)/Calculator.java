@@ -19,7 +19,7 @@ import java.awt.event.ActionEvent;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v1.01 - untested
+ * @version v1.02
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -71,6 +71,7 @@ public class Calculator extends JPanel {
             // Set up the Jpanel
         setBounds(Constants.CONTENT_PANE_AREA);
         setLayout(new BorderLayout(0, 0));
+        setPreferredSize(Constants.FRAME_SIZE);
 
             // Creates the north (top) panel with the input/outputs
         northPanel = getInitialNorthPanel();
@@ -94,32 +95,39 @@ public class Calculator extends JPanel {
         JPanel panel = new JPanel();
         panel.setLayout(new FlowLayout());
         panel.setBackground(Constants.NORTH_PANEL_COLOR);
+        panel.setPreferredSize(Constants.HALF_FRAME_SIZE);
 
             // Label for input1
         JLabel input1Label = new JLabel(Constants.INPUT1_LABEL_TEXT);
+        input1Label.setFont(Constants.NORTH_PANEL_FONT);;
         panel.add(input1Label);
 
             // Input first number
         input1 = new JTextField(Constants.INITIAL_INPUT1_FIELD_TEXT);
         input1.setEditable(Constants.EDITABLE_INPUT);
+        input1.setFont(Constants.NORTH_PANEL_FONT);
         panel.add(input1);
 
             // Label for input1
         JLabel input2Label = new JLabel(Constants.INPUT2_LABEL_TEXT);
+        input2Label.setFont(Constants.NORTH_PANEL_FONT);
         panel.add(input2Label);
 
             // Input first number
         input2 = new JTextField(Constants.INITIAL_INPUT2_FIELD_TEXT);
         input2.setEditable(Constants.EDITABLE_INPUT);
         panel.add(input2);
+        input2.setFont(Constants.NORTH_PANEL_FONT);
 
             // Label for input1
         JLabel outputLabel = new JLabel(Constants.OUTPUT_LABEL_TEXT);
+        outputLabel.setFont(Constants.NORTH_PANEL_FONT);
         panel.add(outputLabel);
 
             // Output for answer
         output = new JTextField(Constants.INITIAL_OUTPUT_FIELD_TEXT);
         output.setEditable(Constants.EDITABLE_OUTPUT);
+        output.setFont(Constants.NORTH_PANEL_FONT);
         panel.add(output);
 
             // return the generated panel
@@ -138,35 +146,42 @@ public class Calculator extends JPanel {
         JPanel panel = new JPanel();
         panel.setLayout(new FlowLayout());
         panel.setBackground(Constants.CENTER_PANEL_COLOR);
+        panel.setPreferredSize(Constants.HALF_FRAME_SIZE);
 
             // Addition function button
         JButton additionButton = new JButton(Constants.ADDITION_BUTTON_LABEL);
         additionButton.addActionListener(this::addNumbers);
+        additionButton.setPreferredSize(Constants.FUNCTION_BUTTON_SIZE);
         panel.add(additionButton);
 
             // Subtraction function button
         JButton subtractionButton = new JButton(Constants.SUBTRACTION_BUTTON_LABEL);
         subtractionButton.addActionListener(this::subtractNumbers);
+        subtractionButton.setPreferredSize(Constants.FUNCTION_BUTTON_SIZE);
         panel.add(subtractionButton);
 
             // Multiplication function button
         JButton multiplicationButton = new JButton(Constants.MULTIPLICATION_BUTTON_LABEL);
         multiplicationButton.addActionListener(this::multiplyNumbers);
+        multiplicationButton.setPreferredSize(Constants.FUNCTION_BUTTON_SIZE);
         panel.add(multiplicationButton);
 
             // Division function button
         JButton divisionButton = new JButton(Constants.DIVISION_BUTTON_LABEL);
         divisionButton.addActionListener(this::divideNumbers);
+        divisionButton.setPreferredSize(Constants.FUNCTION_BUTTON_SIZE);
         panel.add(divisionButton);
 
             // Modulus function button
         JButton modulusButton = new JButton(Constants.MODULUS_BUTTON_LABEL);
         modulusButton.addActionListener(this::moduloNumbers);
+        modulusButton.setPreferredSize(Constants.FUNCTION_BUTTON_SIZE);
         panel.add(modulusButton);
 
             // Reset function buttton
-        JButton resetButton = new JButton(Constant.RESET_BUTTON_LABEL);
+        JButton resetButton = new JButton(Constants.RESET_BUTTON_LABEL);
         resetButton.addActionListener(this::resetNumbers);
+        resetButton.setPreferredSize(Constants.RESET_BUTTON_SIZE);
         panel.add(resetButton);
 
             // Return the generated panel
@@ -185,11 +200,13 @@ public class Calculator extends JPanel {
 
             // Catch exceptions thrown if there are letters
         try {
+
                 // Add the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 + input2;
             output.setText(String.valueOf(answer));
+
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -207,11 +224,13 @@ public class Calculator extends JPanel {
 
             // Catch exceptions thrown if there are letters
         try {
+
                 // Subtract the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 - input2;
             output.setText(String.valueOf(answer));
+
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -230,11 +249,13 @@ public class Calculator extends JPanel {
 
             // Catch excpetions thrown if there are letters
         try {
+
                 // Multiply the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 * input2;
             output.setText(String.valueOf(answer));
+
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -253,11 +274,13 @@ public class Calculator extends JPanel {
 
             // Catch excetions thrown if there are letters
         try {
+
                 // Divide the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 / input2;
             output.setText(String.valueOf(answer));
+
         } catch (Exception ex) {
             // Do nothing if invalid input
         }
@@ -274,11 +297,13 @@ public class Calculator extends JPanel {
 
             // Catch exceptions thrown if there are letters
         try {
+
                 // Modulo numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
             double answer = input1 % input2;
             output.setText(String.valueOf(answer));
+
         } catch (Exception ex) {
             // Do nothing if invalid input
         }

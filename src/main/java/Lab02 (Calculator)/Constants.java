@@ -2,13 +2,14 @@ import java.awt.Dimension;
 import java.awt.Rectangle;
 import java.awt.Point;
 import java.awt.Color;
+import java.awt.Font;
 
 /**
  * Holds universal constants used by either Calculator
  * or CalculatorDriver
  * 
  * @author  JavaScript7777
- * @version v1.01 - untested
+ * @version v1.02
  * @see     Calculator
  * @see     CalculatorDriver
  * @since   v0.02 - untested
@@ -20,7 +21,12 @@ public class Constants {
      * 
      * @since v0.02 - untested
      */
-    public static final Dimension FRAME_SIZE = new Dimension(500, 250);
+    public static final Dimension FRAME_SIZE = new Dimension(700, 120);
+
+    /**
+     * Half of the frame size, split hotdog style, for top and center panel
+     */
+    public static final Dimension HALF_FRAME_SIZE = new Dimension(700, 60);
 
     /**
      * The Origin of the point grid
@@ -59,6 +65,8 @@ public class Constants {
 
     /**
      * The resizability of the frame
+     * 
+     * @since v1.01 - untested
      */
     public static final boolean FRAME_RESIZABLITY = false;
 
@@ -95,7 +103,7 @@ public class Constants {
      * 
      * @since v1.0 - untested
      */
-    public static final String INITIAL_INPUT1_FIELD_TEXT = "1234";
+    public static final String INITIAL_INPUT1_FIELD_TEXT = "12345";
 
     /**
      * Label text for input 2 text label
@@ -109,7 +117,7 @@ public class Constants {
      * 
      * @since v1.0 - untested
      */
-    public static final String INITIAL_INPUT2_FIELD_TEXT = "5678";
+    public static final String INITIAL_INPUT2_FIELD_TEXT = "67890";
     
     /**
      * Editability for output text fields
@@ -130,7 +138,7 @@ public class Constants {
      * 
      * @since v1.0 - untested
      */
-    public static final String INITIAL_OUTPUT_FIELD_TEXT = "0000";
+    public static final String INITIAL_OUTPUT_FIELD_TEXT = "0000000000";
 
     /**
      * Label text for the addition button
@@ -176,17 +184,33 @@ public class Constants {
 
     /**
      * The color of the north panel
+     * 
+     * @since v1.01 - untested
      */
     public static final Color NORTH_PANEL_COLOR = new Color(0, 255, 0);
 
     /**
      * The color of the center (bottom) panel
+     * 
+     * @since v1.01 - untested
      */
     public static final Color CENTER_PANEL_COLOR = new Color(255, 0, 0);
 
     /**
      * The size of the functions in the center (bottom) panel
+     * 
+     * @since v1.01 - untested
      */
-    public static final Dimension FUNCTION_BUTTON_SIZE = new Dimension(20, 20);
+    public static final Dimension FUNCTION_BUTTON_SIZE = new Dimension(50, 50);
+
+    /**
+     * The reset button size in the center (bottom) panel
+     */
+    public static final Dimension RESET_BUTTON_SIZE = new Dimension(100, 50);
+
+    /**
+     * The font of the north panel
+     */
+    public static final Font NORTH_PANEL_FONT = new Font(Font.MONOSPACED, Font.PLAIN, 20);
 
 }
