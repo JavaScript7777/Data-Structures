@@ -19,7 +19,7 @@ import java.awt.event.ActionEvent;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v1.00 - untested
+ * @version v1.01 - untested
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -93,6 +93,7 @@ public class Calculator extends JPanel {
             // initialize panel
         JPanel panel = new JPanel();
         panel.setLayout(new FlowLayout());
+        panel.setBackground(Constants.NORTH_PANEL_COLOR);
 
             // Label for input1
         JLabel input1Label = new JLabel(Constants.INPUT1_LABEL_TEXT);
@@ -136,6 +137,7 @@ public class Calculator extends JPanel {
             // initialize panel
         JPanel panel = new JPanel();
         panel.setLayout(new FlowLayout());
+        panel.setBackground(Constants.CENTER_PANEL_COLOR);
 
             // Addition function button
         JButton additionButton = new JButton(Constants.ADDITION_BUTTON_LABEL);

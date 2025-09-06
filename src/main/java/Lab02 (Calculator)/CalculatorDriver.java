@@ -6,7 +6,7 @@ import javax.swing.JFrame;
  * % (modulus) function buttons
  * 
  * @author  JavaScript7777
- * @version v1.00 - untested
+ * @version v1.01 - untested
  * @see     Constants
  * @see     Calculator
  * @since   v0.01 - untested
@@ -28,6 +28,7 @@ public class CalculatorDriver {
         frame.pack();
         frame.setLocation(Constants.FRAME_LOCATION);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setResizable(Constants.FRAME_RESIZABLITY);
         frame.setVisible(Constants.FRAME_VISIBILITY);
 
     }

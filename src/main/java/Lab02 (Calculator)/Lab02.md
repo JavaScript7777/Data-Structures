@@ -14,7 +14,15 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
-### [v1.0 - untested] -- 9-5-2025
+### [v1.01 - untested] -- 9-5-2025
+- Color Update
+- Added:   Color to background
+- Updated: Size of function buttons
+- Updated: Resizability of frame: false
+- Fixed:   Spelling error
+- Fixed:   Random character
+
+### [v1.00 - untested] -- 9-5-2025
 - Constants Update
 - Added:   A bunch of constants in Constant.java
 - Updated: Calculator.java with new constants
