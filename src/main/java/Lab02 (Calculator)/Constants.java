@@ -9,7 +9,7 @@ import java.awt.Font;
  * or CalculatorDriver
  * 
  * @author  JavaScript7777
- * @version v1.02
+ * @version v1.04
  * @see     Calculator
  * @see     CalculatorDriver
  * @since   v0.02 - untested

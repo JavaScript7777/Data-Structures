@@ -14,6 +14,9 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v1.04] -- 9-6-2025
+- Finalized Version
+
 ### [v1.03] -- 9-6-2025
 - Output Fit Update
 - Fixed: Answer not fitting and being shown at weird positions

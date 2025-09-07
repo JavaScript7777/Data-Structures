@@ -19,7 +19,7 @@ import java.awt.event.ActionEvent;
  * </pre>
  * 
  * @author  JavaScript7777
- * @version v1.02
+ * @version v1.04
  * @see     Constants
  * @since   v0.01 - untested
  */
