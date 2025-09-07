@@ -5,7 +5,7 @@ import javax.swing.JFrame;
  * center, in their corresponding locations on the window
  * 
  * @author  JavaScript7777
- * @version v1.01
+ * @version v1.03 - untested
  * @see     Constants
  * @see     Panel00
  * @since   v0.01 - untested
@@ -22,11 +22,11 @@ public class Driver01 {
 
             // Create the frame
         JFrame frame = new JFrame(Constants.FRAME_TITLE);
-        frame.getContentPane().setPreferredSize(Constants.FRAME_SIZE);
+        frame.setContentPane(new Panel01());
         frame.pack();
         frame.setLocation(Constants.FRAME_LOCATION);
-        frame.add(new Panel01());
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setResizability(Constants.FRAME_RESIZABILITY);
         frame.setVisible(Constants.FRAME_VISIBILITY);
 
     }

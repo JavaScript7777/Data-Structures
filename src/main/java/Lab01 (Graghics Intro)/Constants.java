@@ -8,7 +8,7 @@ import java.awt.Font;
  * Any universal constants used by either, Driver00 or Panel00
  * 
  * @author  JavaScript7777
- * @version v1.01
+ * @version v1.03 - untested
  * @see     Driver00
  * @see     Panel00
  * @since   v0.01 - untested
@@ -24,13 +24,22 @@ public class Constants {
 
     /**
      * The title of the window
+     * 
+     * @since v1.01
      */
-    public static final String FRAME_TITLE = "Lab01";
+    public static final String FRAME_TITLE = "Lab01 (Graghics Intro)";
 
     /**
      * Whether the frame initializes as visible
+     * 
+     * @since v1.01
      */
     public static final boolean FRAME_VISIBILITY = true;
+
+    /**
+     * Sets the frame resizability
+     */
+    public static final boolean FRAME_RESIZABILITY = false;
 
     /**
      * Point for the top left of a container

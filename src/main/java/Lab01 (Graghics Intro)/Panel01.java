@@ -19,7 +19,7 @@ import java.awt.Font;
  * <\pre>
  * 
  * @author  JavaScript7777
- * @version v1.01
+ * @version v1.03 - untested
  * @see     Constants
  * @since   v0.01 - untested
  */
@@ -35,6 +35,7 @@ public class Panel01 extends JPanel {
             // Prepare panel
         setBounds(Constants.CONTENT_PANE_AREA);
         setLayout(new BorderLayout());
+        setPreferredSize(Constants.FRAME_SIZE);
 
             // Label for north
         JLabel north = new JLabel(Constants.NORTH_LABEL_NAME, SwingConstants.CENTER);
