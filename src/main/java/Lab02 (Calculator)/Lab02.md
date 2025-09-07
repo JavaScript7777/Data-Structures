@@ -1,4 +1,4 @@
-# Lab01
+# Lab02
 This lab introduces buttons, action listeners and,
 text boxes into GUI development, in a calculator lab.
 It is a simple 5 function calculator with +, -, x, /,
