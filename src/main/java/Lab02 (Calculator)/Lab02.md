@@ -14,11 +14,15 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
-### [v1.02] -- 9-5-2025
+### [v1.03] -- 9-6-2025
+- Output Fit Update
+- Fixed: Answer not fitting and being shown at weird positions
+
+### [v1.02] -- 9-6-2025
 - Panel Update
 - Updated: Made north and center panel equal sizes
 - Updated: Size of the frame, wider and shorter
-- Updated: Seeable characters per text field
+- Updated: Number of seeable characters per text field
 - Updated: Font in north panel to be monospaced
 
 ### [v1.01 - untested] -- 9-5-2025

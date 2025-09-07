@@ -204,8 +204,9 @@ public class Calculator extends JPanel {
                 // Add the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
-            double answer = input1 + input2;
-            output.setText(String.valueOf(answer));
+            String answer = String.valueOf(input1 + input2);
+            int numberOfDigits = Math.min(answer.length(), Constants.INITIAL_OUTPUT_FIELD_TEXT.length());
+            output.setText(answer.substring(Constants.INITIAL_STRING_INDEX, numberOfDigits));
 
         } catch (Exception ex) {
             // Do nothing if invalid input
@@ -228,8 +229,9 @@ public class Calculator extends JPanel {
                 // Subtract the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
-            double answer = input1 - input2;
-            output.setText(String.valueOf(answer));
+            String answer = String.valueOf(input1 - input2);
+            int numberOfDigits = Math.min(answer.length(), Constants.INITIAL_OUTPUT_FIELD_TEXT.length());
+            output.setText(answer.substring(Constants.INITIAL_STRING_INDEX, numberOfDigits));
 
         } catch (Exception ex) {
             // Do nothing if invalid input
@@ -253,8 +255,9 @@ public class Calculator extends JPanel {
                 // Multiply the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
-            double answer = input1 * input2;
-            output.setText(String.valueOf(answer));
+            String answer = String.valueOf(input1 * input2);
+            int numberOfDigits = Math.min(answer.length(), Constants.INITIAL_OUTPUT_FIELD_TEXT.length());
+            output.setText(answer.substring(Constants.INITIAL_STRING_INDEX, numberOfDigits));
 
         } catch (Exception ex) {
             // Do nothing if invalid input
@@ -278,8 +281,9 @@ public class Calculator extends JPanel {
                 // Divide the numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
-            double answer = input1 / input2;
-            output.setText(String.valueOf(answer));
+            String answer = String.valueOf(input1 / input2);
+            int numberOfDigits = Math.min(answer.length(), Constants.INITIAL_OUTPUT_FIELD_TEXT.length());
+            output.setText(answer.substring(Constants.INITIAL_STRING_INDEX, numberOfDigits));
 
         } catch (Exception ex) {
             // Do nothing if invalid input
@@ -301,8 +305,9 @@ public class Calculator extends JPanel {
                 // Modulo numbers
             double input1 = Double.parseDouble(this.input1.getText());
             double input2 = Double.parseDouble(this.input2.getText());
-            double answer = input1 % input2;
-            output.setText(String.valueOf(answer));
+            String answer = String.valueOf(input1 % input2);
+            int numberOfDigits = Math.min(answer.length(), Constants.INITIAL_OUTPUT_FIELD_TEXT.length());
+            output.setText(answer.substring(Constants.INITIAL_STRING_INDEX, numberOfDigits));
 
         } catch (Exception ex) {
             // Do nothing if invalid input

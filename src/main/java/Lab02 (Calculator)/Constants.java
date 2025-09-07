@@ -25,6 +25,8 @@ public class Constants {
 
     /**
      * Half of the frame size, split hotdog style, for top and center panel
+     * 
+     * @since v1.02
      */
     public static final Dimension HALF_FRAME_SIZE = new Dimension(700, 60);
 
@@ -205,12 +207,23 @@ public class Constants {
 
     /**
      * The reset button size in the center (bottom) panel
+     * 
+     * @since v1.02
      */
     public static final Dimension RESET_BUTTON_SIZE = new Dimension(100, 50);
 
     /**
      * The font of the north panel
+     * 
+     * @since v1.02
      */
     public static final Font NORTH_PANEL_FONT = new Font(Font.MONOSPACED, Font.PLAIN, 20);
+
+    /**
+     * The initial index of a string
+     * 
+     * @since v1.03
+     */
+    public static final int INITIAL_STRING_INDEX = 0;
 
 }
