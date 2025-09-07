@@ -15,6 +15,10 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v1.04] -- 9-6-2025
+- Finalized Version
+- Fixed: JFrame.setResizable() (was: JFrame.setResizability())
+
 ### [v1.03 - untested] -- 9-6-2025
 - Imporvements 2
 - Improvement: Replace JFrame.add() with JFrame.setContentPane()
