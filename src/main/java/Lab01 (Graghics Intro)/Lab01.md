@@ -4,10 +4,6 @@ was to create a JFrame, with a JPanel that has a
 BorderLayout. Label the north, west, east, south, and
 center, with section name and specific colors
 
-## Future Imporvements
-- Allow resizeabilitly (keep square, maybe resize text)
-- Change frame title to "Lab01 (Graghics Intro)"
-
 ## Change Log
 Changes made between updates, update names with:
 - "- untested", are changes made over online editors,
