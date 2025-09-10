@@ -9,12 +9,27 @@ color values until they match.
 ## Credit
 Unknown: Created the base structure of the lab
 
+## Style
+This lab follows a differnt style than my others, I
+refrained from adding a Constants.java file or any
+other file in order to maintain the original
+style/structure of the provided code. I altered some
+of the style to be more uniform such as some exccessive
+comments and changed tab size from 3 to 4 spaces.
+
+
 ## Change Log
 Changes made between updates, update names with:
 - "- untested", are changes made over online editors,
 was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
+
+### [v0.02] -- 9-9-2025
+- Style Update
+- Added:   JavaDoc comments
+- Changed: tab size from 3 to 4
+- Removed: exccessive comments
 
 ### [v0.01] -- 9-9-2025
 - The Orginal Blue Print
