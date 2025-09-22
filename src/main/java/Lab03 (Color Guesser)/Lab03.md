@@ -9,14 +9,13 @@ color values until they match.
 ## Credit
 Unknown: Created the base structure of the lab
 
-## Style
-This lab follows a differnt style than my others, I
-refrained from adding a Constants.java file or any
-other file in order to maintain the original
-style/structure of the provided code. I altered some
-of the style to be more uniform such as some exccessive
+## Structure
+This lab follows a differnt structure from the previous,
+I refrained from adding a Constants.java file or any
+other file in order to maintain the original structure
+of the provided code. I altered some of the structure
+within the file to be more uniform such as some exccessive
 comments and changed tab size from 3 to 4 spaces.
-
 
 ## Change Log
 Changes made between updates, update names with:
@@ -24,6 +23,12 @@ Changes made between updates, update names with:
 was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
+
+### [v1.00] -- 9-21-2025
+- Finished general functionality
+- Added: Guess My Color label
+- Added: Sample and target panels
+- Added: Add/Remove red, green, blue buttons
 
 ### [v0.02] -- 9-9-2025
 - Style Update
