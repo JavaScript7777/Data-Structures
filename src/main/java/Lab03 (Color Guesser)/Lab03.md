@@ -24,6 +24,12 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v1.01] -- 9-29-2025
+- Polished Program
+- Added: confetti at the end of the program
+- Added: dialog for when you win
+- Added: A lot of comments
+
 ### [v1.00] -- 9-21-2025
 - Finished general functionality
 - Added: Guess My Color label
