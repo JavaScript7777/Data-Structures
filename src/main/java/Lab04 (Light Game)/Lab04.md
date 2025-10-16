@@ -25,6 +25,9 @@ was unable to be tested.
 - "- partially tested" are changes added after testing
 but might not be all of the fixes.
 
+### [v1.00] -- 10-15-2025
+- Verfied [v1.00 - partially tested]
+
 ### [v1.00 - partially tested] -- 10-15-2025
 - Full Lab
 - Added: All files and features
