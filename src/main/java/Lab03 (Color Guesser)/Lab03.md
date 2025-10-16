@@ -17,6 +17,11 @@ of the provided code. I altered some of the structure
 within the file to be more uniform such as some exccessive
 comments and changed tab size from 3 to 4 spaces.
 
+## Future Changes
+- Move confetti array into Confetti4D class
+- Add method for the change color buttons to increase readability of the init GUI
+- Overall increase readability of initGUI();
+
 ## Change Log
 Changes made between updates, update names with:
 - "- untested", are changes made over online editors,
@@ -25,7 +30,7 @@ was unable to be tested.
 but might not be all of the fixes.
 
 ### [v1.01] -- 9-29-2025
-- Polished Program
+- Polished version
 - Added: confetti at the end of the program
 - Added: dialog for when you win
 - Added: A lot of comments
